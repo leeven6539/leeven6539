@@ -3,4 +3,4 @@
 I build and test robotics projects. I’m interested in mechanical design, computer vision, and software.
 
 - **Robotics and CAD:** I design and iterate on 3D-printed parts, build prototypes, and use physical tests to check the design.
-- **Software:** I work with Python and Java and am building Science Bowl Arena, a web app for practicing and playing Science Bowl.
+- **Software:** I work with Python and Java sometimes.
